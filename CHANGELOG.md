@@ -5,6 +5,7 @@ All notable changes to **Factorio AI Commander** and **Factorio AI Bridge** (`fa
 ## [Unreleased]
 
 ### Fixed
+- `long_bracket()` 在文本以 `]`、`]=` 等结尾时会提前闭合 Lua 长字符串、产生语法错误（例如 `[1,2]`）；现在会跳过这样的等号层数（#8）。
 - 整数环境变量（`FAI_RCON_PORT`、`FAI_NEST_CLEAR`、`FAI_RAIL_ESCALATION_DIST`、`FAI_MAX_ENGINEERS_PER_PLANET`）填了非法值时，启动报错会指名是哪个变量、原值是什么，而不是一句裸的 `invalid literal for int()`。
 
 ## [0.2.0] - 2026-11-26
